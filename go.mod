@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/gofiber/fiber/v2 v2.52.16
 	github.com/rs/zerolog v1.35.1
-	github.com/valyala/fasthttp v1.79.0
+	github.com/valyala/fasthttp v1.81.0
 )
 
 require (
